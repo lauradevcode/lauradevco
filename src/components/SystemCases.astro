@@ -4,12 +4,18 @@ import { systemProjects } from '../data/content';
 <div class="system-cases">
   {systemProjects.map(project => (
     <article class="system-case">
-      <a class="system-cover" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir ${project.title} em nova aba`}>
+      {project.url ? (
+        <a class="system-cover" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir ${project.title} em nova aba`}>
         <img src={project.image} width="1600" height="1040" loading="lazy" decoding="async" alt={project.imageAlt} />
         <span class="system-cover-action" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
         </span>
       </a>
+      ) : (
+        <div class="system-cover system-cover-static">
+          <img src={project.image} width="1600" height="1040" loading="lazy" decoding="async" alt={project.imageAlt} />
+        </div>
+      )}
       <div class="system-content">
         <p class="system-category">{project.category}</p>
         <h3>{project.title}</h3>
@@ -19,7 +25,11 @@ import { systemProjects } from '../data/content';
             <li><svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 10 3.5 3.5 7.5-7.5"/></svg>{feature}</li>
           ))}
         </ul>
-        <a class="system-demo" href={project.url} target="_blank" rel="noopener noreferrer">{project.linkLabel}<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        {project.url ? (
+          <a class="system-demo" href={project.url} target="_blank" rel="noopener noreferrer">{project.linkLabel}<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        ) : (
+          <span class="system-demo-pending">Demonstração em breve</span>
+        )}
       </div>
     </article>
   ))}
@@ -29,7 +39,7 @@ import { systemProjects } from '../data/content';
   .system-case{min-width:0;border:1px solid #dcd7d0;background:#fff;display:flex;flex-direction:column}
   .system-cover{position:relative;display:block;overflow:hidden;background:#e7e3dc}
   .system-cover img{display:block;width:100%;height:auto;aspect-ratio:20/13;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
-  .system-cover:hover img{transform:scale(1.025)}
+  .system-cover:not(.system-cover-static):hover img{transform:scale(1.025)}
   .system-cover-action{position:absolute;top:15px;right:15px;display:grid;place-items:center;width:42px;height:42px;background:#fff;color:#191919;box-shadow:0 3px 14px #0002}
   .system-content{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(20px,2.2vw,31px)}
   .system-category{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
@@ -39,6 +49,7 @@ import { systemProjects } from '../data/content';
   .system-features li{display:flex;gap:9px;align-items:flex-start;color:#302e2b;font-size:14px;line-height:1.55}
   .system-features svg{flex-shrink:0;color:var(--red);margin-top:3px}
   .system-demo{display:flex;align-items:center;justify-content:space-between;gap:18px;font-weight:700;font-size:14px;min-height:48px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:12px 16px;margin-top:auto;transition:background .2s,border-color .2s}
+  .system-demo-pending{margin-top:auto;font-size:13px;font-weight:600;color:#66615c;padding-block:11px}
   .system-demo:hover{background:var(--red);border-color:var(--red);color:#fff}
   @media(max-width:700px){.system-cases{grid-template-columns:1fr;gap:24px}.system-content{padding:22px}.system-demo{width:100%}.system-cover-action{width:38px;height:38px;top:10px;right:10px}.system-content h3{font-size:23px}}
   @media(prefers-reduced-motion:reduce){.system-cover img,.system-demo{transition:none}}

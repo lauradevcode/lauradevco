@@ -89,6 +89,28 @@ export const projects = [...projectEntries].sort((a, b) => (b.publishedAt ?? "")
 // Sistemas web em uma categoria própria; ordenados por data de inclusão no portfólio.
 export const systemProjects = [
   {
+    title: 'Névia — Loja virtual',
+    category: 'E-commerce · Moda feminina',
+    description: 'Vitrine digital de moda feminina com uma identidade delicada e editorial, organizada para descobrir coleções e simular uma compra do início ao fim.',
+    features: ['Catálogo com busca e filtros por tamanho', 'Galeria de produtos e seleção de tamanhos', 'Sacola, cupom e checkout demonstrativo'],
+    image: '/images/projetos/nevia-sistema-web.webp',
+    imageAlt: 'Mockup da vitrine e do catálogo Névia com as imagens originais do projeto',
+    url: '',
+    linkLabel: 'Explorar a loja demo',
+    publishedAt: '2026-12-18'
+  },
+  {
+    title: 'Amelune — Loja virtual',
+    category: 'E-commerce · Moda feminina',
+    description: 'Experiência de compra digital com direção visual sofisticada, coleções temáticas e navegação orientada à descoberta de peças.',
+    features: ['Catálogo com coleções e filtros', 'Variações de cor, tamanhos e compra rápida', 'Sacola, cashback e checkout demonstrativo'],
+    image: '/images/projetos/amelune-sistema-web.webp',
+    imageAlt: 'Mockup da página inicial e do catálogo Amelune com as imagens originais do projeto',
+    url: '',
+    linkLabel: 'Explorar a loja demo',
+    publishedAt: '2026-12-18'
+  },
+  {
     title: 'Vélor — Loja virtual',
     category: 'E-commerce · Moda masculina',
     description: 'Uma experiência de compra digital que organiza o catálogo e conduz o cliente da descoberta do produto até a finalização do pedido.',
