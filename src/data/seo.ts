@@ -9,8 +9,8 @@ const pages: Record<string, { title: string; description: string; service?: stri
     description: 'Criação de sites em Brasília, Google Meu Negócio, anúncios e design para redes sociais. Atendimento a psicólogos, advogados, autônomos e empresas.'
   },
   '/portfolio/': {
-    title: 'Portfólio de Sites e Design | Laura Dev Code',
-    description: 'Conheça sites, páginas de vendas e artes para redes sociais criados por Laura Dev Code para profissionais liberais e negócios.'
+    title: 'Portfólio de Sistemas Web, Sites e Design | Laura Dev Code',
+    description: 'Conheça sistemas web, lojas virtuais, plataformas digitais, sites e design desenvolvidos por Laura Dev Code para profissionais e negócios.'
   },
   '/sobre/': {
     title: 'Sobre Laura | Criação de Sites em Brasília | Laura Dev Code',

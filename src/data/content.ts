@@ -78,3 +78,29 @@ const projectEntries: { title: string; category: string; description: string; sc
 
 // Datas iguais preservam a ordem de cadastro; insira o mais novo antes dos demais.
 export const projects = [...projectEntries].sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+
+// Sistemas web em uma categoria própria; ordenados por data de inclusão no portfólio.
+export const systemProjects = [
+  {
+    title: 'Vélor — Loja virtual',
+    category: 'E-commerce · Moda masculina',
+    description: 'Uma experiência de compra digital que organiza o catálogo e conduz o cliente da descoberta do produto até a finalização do pedido.',
+    features: ['Catálogo com filtros e busca', 'Variações de tamanho e cor', 'Sacola e checkout demonstrativo'],
+    image: '/images/projetos/velor-sistema-web.webp',
+    imageAlt: 'Capturas reais da vitrine e da página inicial da loja Vélor',
+    url: 'https://loja-velor-demo.vercel.app/',
+    linkLabel: 'Explorar a loja demo',
+    publishedAt: '2026-12-18'
+  },
+  {
+    title: 'R360 — Residência Médica',
+    category: 'EdTech · Plataforma de estudos',
+    description: 'Uma plataforma educacional que organiza conteúdos, questões e simulados para a preparação de candidatos à residência médica.',
+    features: ['Estudo dirigido por módulos', 'Simulados com níveis e cronômetro', 'Prévia de relatórios de desempenho'],
+    image: '/images/projetos/r360-plataforma-web.webp',
+    imageAlt: 'Capturas reais da prévia de relatórios e da página inicial da plataforma R360',
+    url: 'https://plataforma-r360.vercel.app/',
+    linkLabel: 'Explorar a plataforma',
+    publishedAt: '2026-12-18'
+  }
+].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
