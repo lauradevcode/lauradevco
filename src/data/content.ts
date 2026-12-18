@@ -15,13 +15,14 @@ export const services = [
 // Botão "Visualizar site ao vivo" aparece apenas para endereço HTTPS confirmado.
 // Se não houver link, mantenha url: ''.
 // Descreva somente entregas comprovadas; URLs são opcionais.
-const projectEntries: { title: string; category: string; description: string; scope: string; image: string; url: string; publishedAt?: string }[] = [
+const projectEntries: { title: string; category: string; description: string; scope: string; image: string; cover: string; url: string; publishedAt?: string }[] = [
   {
     title: 'Helena Duarte — Estética Avançada',
     category: 'Estética feminina · Landing page premium',
     description: 'Projeto demonstrativo para clínicas de estética, com direção visual editorial, vídeo de procedimentos e apresentação dos tratamentos.',
     scope: 'Landing page responsiva com microinterações, vídeo no banner, pré-atendimento via WhatsApp e estrutura de SEO local.',
     image: '/images/projetos/helena-duarte-estetica.webp',
+    cover: '/images/projetos/helena-duarte-estetica-capa.webp',
     url: 'https://lp-esteticafeminina.vercel.app/',
     publishedAt: '2026-11-25'
   },
@@ -31,6 +32,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Página criada para apresentar projetos de arquitetura e interiores, com direção visual editorial, navegação por seções e chamadas para iniciar um projeto.',
     scope: 'Criação de página para apresentar projetos de arquitetura e interiores, com adaptação para celulares.',
     image: '/images/projetos/noma-arquitetura-interiores.png',
+    cover: '/images/projetos/noma-arquitetura-interiores-capa.webp',
     url: 'https://lp-arquitetura-lauradevcode.vercel.app/'
   },
   {
@@ -39,6 +41,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Página para apresentar serviços contábeis, com apresentação clara da proposta, navegação por serviços e chamadas para solicitação de orçamento.',
     scope: 'Criação de página de serviços contábeis, com adaptação para celulares.',
     image: '/images/projetos/norte-contabilidade.png',
+    cover: '/images/projetos/norte-contabilidade-capa.webp',
     url: 'https://lp-contabilidade-lauradevcode.vercel.app/'
   },
   {
@@ -47,6 +50,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Landing page para apresentar serviços de estética automotiva, destacar os cuidados com o veículo e facilitar a solicitação de orçamentos.',
     scope: 'Criação de landing page com identidade visual automotiva, apresentação dos serviços e chamadas para contato pelo WhatsApp.',
     image: '/images/projetos/nova-detail-estetica-automotiva.png',
+    cover: '/images/projetos/nova-detail-estetica-automotiva-capa.webp',
     publishedAt: '2026-11-25',
     url: 'https://lp-esteticaautomotiva-flax.vercel.app/'
   },
@@ -56,6 +60,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Projeto desenvolvido para apresentação digital de um escritório de advocacia. Veja a captura ampliada para conhecer a interface e o trabalho visual.',
     scope: 'Projeto web para o segmento jurídico.',
     image: '/images/projetos/wilson-alves-advocacia.png',
+    cover: '/images/projetos/wilson-alves-advocacia-capa.webp',
     url: 'https://wilsonalvesadv.com.br/' // Site ao vivo ainda não verificado; mantém o botão oculto.
   },
   {
@@ -64,6 +69,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Projeto de presença digital para uma profissional de psicologia. A captura mostra a composição visual e a apresentação do serviço.',
     scope: 'Projeto web para profissional da área de psicologia.',
     image: '/images/projetos/daiane-alcantara.png',
+    cover: '/images/projetos/daiane-alcantara-capa.webp',
     url: 'https://www.daianealcantara.com.br/'
   },
   {
@@ -72,6 +78,7 @@ const projectEntries: { title: string; category: string; description: string; sc
     description: 'Projeto digital para apresentação de serviços de treinamento físico. Explore a captura para visualizar o trabalho desenvolvido.',
     scope: 'Projeto web para profissional de treinamento físico.',
     image: '/images/projetos/luan-pereira.png',
+    cover: '/images/projetos/luan-pereira-capa.webp',
     url: 'https://lp-luan-personal.vercel.app/' // Site ao vivo ainda não verificado; mantém o botão oculto.
   }
 ];
