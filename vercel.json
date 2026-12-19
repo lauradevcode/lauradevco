@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/api/blog-public"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/blog-public?slug=:slug"
+    },
+    {
+      "source": "/blog-admin",
+      "destination": "/api/blog-admin"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/blog-sitemap"
+    }
+  ],
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
